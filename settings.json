@@ -1,0 +1,220 @@
+{
+  "SeeDocsAt": "https://microsoft.github.io/AirSim/settings/",
+  "SettingsVersion": 1.2,
+  "SimMode": "Multirotor",
+  "ClockSpeed": 1.0,
+  "LocalHostIp": "127.0.0.1",
+  "ApiServerPort": 41451,
+  "ViewMode": "NoDisplay",
+  "Recording": {
+    "RecordOnMove": false,
+    "RecordInterval": 0.05,
+    "Cameras": [
+      {
+        "CameraName": "0",
+        "ImageType": 0,
+        "PixelsAsFloat": false,
+        "Compress": true
+      }
+    ]
+  },
+  "Vehicles": {
+    "Drone1": {
+      "VehicleType": "SimpleFlight",
+      "AutoCreate": true,
+      "X": 0.0,
+      "Y": 0,
+      "Z": -1,
+      "Pitch": 0,
+      "Roll": 0,
+      "Yaw": 0,
+      "Sensors": {
+        "Barometer": {
+          "SensorType": 1,
+          "Enabled": true
+        },
+        "Imu": {
+          "SensorType": 2,
+          "Enabled": true
+        },
+        "Gps": {
+          "SensorType": 3,
+          "Enabled": true
+        },
+        "Magnetometer": {
+          "SensorType": 4,
+          "Enabled": true
+        },
+        "Distance": {
+          "SensorType": 5,
+          "Enabled": true,
+          "MinDistance": 0.2,
+          "MaxDistance": 40.0,
+          "X": 0,
+          "Y": 0,
+          "Z": 0,
+          "Yaw": 0,
+          "Pitch": 0,
+          "Roll": 0,
+          "DrawDebugPoints": false
+        }
+      },
+      "Cameras": {
+        "front_center": {
+          "CaptureSettings": [
+            {
+              "ImageType": 0,
+              "Width": 256,
+              "Height": 144,
+              "FOV_Degrees": 90,
+              "AutoExposureSpeed": 100,
+              "AutoExposureBias": 0,
+              "AutoExposureMaxBrightness": 0.64,
+              "AutoExposureMinBrightness": 0.03,
+              "MotionBlurAmount": 0,
+              "TargetGamma": 1.0,
+              "ProjectionMode": "",
+              "OrthoWidth": 5.12
+            },
+            {
+              "ImageType": 2,
+              "Width": 256,
+              "Height": 144,
+              "FOV_Degrees": 90,
+              "AutoExposureSpeed": 100,
+              "AutoExposureBias": 0,
+              "AutoExposureMaxBrightness": 0.64,
+              "AutoExposureMinBrightness": 0.03,
+              "MotionBlurAmount": 0,
+              "TargetGamma": 1.0,
+              "ProjectionMode": "",
+              "OrthoWidth": 5.12
+            }
+          ],
+          "X": 0.50,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Pitch": 0.0,
+          "Roll": 0.0,
+          "Yaw": 0.0
+        }
+      }
+    }
+  },
+  "CameraDefaults": {
+    "CaptureSettings": [
+      {
+        "ImageType": 0,
+        "Width": 256,
+        "Height": 144,
+        "FOV_Degrees": 90,
+        "AutoExposureSpeed": 100,
+        "AutoExposureBias": 0,
+        "AutoExposureMaxBrightness": 0.64,
+        "AutoExposureMinBrightness": 0.03,
+        "MotionBlurAmount": 0,
+        "TargetGamma": 1.0,
+        "ProjectionMode": "",
+        "OrthoWidth": 5.12
+      },
+      {
+        "ImageType": 2,
+        "Width": 256,
+        "Height": 144,
+        "FOV_Degrees": 90,
+        "AutoExposureSpeed": 100,
+        "AutoExposureBias": 0,
+        "AutoExposureMaxBrightness": 0.64,
+        "AutoExposureMinBrightness": 0.03,
+        "MotionBlurAmount": 0,
+        "TargetGamma": 1.0,
+        "ProjectionMode": "",
+        "OrthoWidth": 5.12
+      }
+    ],
+    "NoiseSettings": [
+      {
+        "Enabled": false,
+        "ImageType": 0,
+        "RandSeed": 0,
+        "RandSize": 1000,
+        "RandSpeed": 100,
+        "MinNoiseSigma": 2.0,
+        "MaxNoiseSigma": 10.0,
+        "NoiseSigmaSpeed": 1.0,
+        "MinNoiseMean": 0.0,
+        "MaxNoiseMean": 0.0,
+        "NoiseMeanSpeed": 1.0,
+        "EnabledMinWidth": 0.0,
+        "EnabledMinHeight": 0.0,
+        "HorzBlurSize": 0.0,
+        "VertBlurSize": 0.0,
+        "HorzWaveNoiseFreq": 0.0,
+        "VertWaveNoiseFreq": 0.0,
+        "HorzWaveNoiseSpeed": 0.0,
+        "VertWaveNoiseSpeed": 0.0,
+        "HorzContWaveNoiseAmpl": 0.0,
+        "VertContWaveNoiseAmpl": 0.0,
+        "HorzContWaveNoiseFreq": 0.0,
+        "VertContWaveNoiseFreq": 0.0,
+        "HorzContWaveNoiseSpeed": 0.0,
+        "VertContWaveNoiseSpeed": 0.0,
+        "HorzFenceFreq": 0.0,
+        "VertFenceFreq": 0.0,
+        "NoiseDensity": 0.0,
+        "RandContrib": 0.0,
+        "RandSpeed": 0.0,
+        "RandSize": 0.0,
+        "RandDensity": 0.0,
+        "RandRectAlpha": 0.0,
+        "RandRectWidth": 0.0,
+        "RandRectHeight": 0.0,
+        "RandRectSpeed": 0.0
+      }
+    ],
+    "Gimbal": {
+      "Stabilization": 0,
+      "Pitch": 0,
+      "Roll": 0,
+      "Yaw": 0
+    }
+  },
+  "SubWindows": [
+    {
+      "WindowID": 0,
+      "CameraName": "front_center",
+      "ImageType": 0,
+      "VehicleName": "Drone1",
+      "Visible": false,
+      "External": false,
+      "X": 0.0,
+      "Y": 0.0,
+      "Width": 0.5,
+      "Height": 0.5
+    },
+    {
+      "WindowID": 1,
+      "CameraName": "front_center",
+      "ImageType": 2,
+      "VehicleName": "Drone1",
+      "Visible": false,
+      "External": false,
+      "X": 0.5,
+      "Y": 0.0,
+      "Width": 0.5,
+      "Height": 0.5
+    },
+    {
+      "WindowID": 2,
+      "CameraName": "front_center",
+      "ImageType": 3,
+      "VehicleName": "Drone1",
+      "Visible": false,
+      "External": false,
+      "X": 0.0,
+      "Y": 0.5,
+      "Width": 0.5,
+      "Height": 0.5
+    }
+  ]
+}
